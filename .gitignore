@@ -1,0 +1,29 @@
+# Dotfolders (e.g. .claude, .vscode, .idea)
+.*/
+
+# Markdown notes
+*.md
+
+# Resume sources/artifacts (LaTeX + PDF)
+resume/
+
+# LaTeX intermediates anywhere in the tree
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# macOS
+.DS_Store
+
+# Editor swap/backup
+*.swp
+*~
+
+# Node / env
+node_modules/
+.env
+.env.local
